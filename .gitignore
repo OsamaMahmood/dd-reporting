@@ -4,7 +4,7 @@ __pycache__/
 *.pyc
 output/
 reports/
-*.pdf
-*.md
+reports/*.pdf
+reports/*.md
 !README.md
 .DS_Store
